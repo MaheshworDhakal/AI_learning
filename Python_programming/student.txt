@@ -1,0 +1,5 @@
+Name:  Maheshhwor Dhakal
+Age: 20
+Course: Computer Engineering
+
+Subject: Artificial Intelligence
